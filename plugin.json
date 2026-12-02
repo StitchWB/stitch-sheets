@@ -28,55 +28,68 @@
       },
       {
         "name": "init_schema",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["network_egress", "plugin_data_mutation"]
       },
       {
         "name": "upsert_link",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["network_egress", "plugin_data_mutation"]
       },
       {
         "name": "delete_link",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["network_egress", "plugin_data_mutation"]
       },
       {
         "name": "upsert_account_link",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["network_egress", "plugin_data_mutation"]
       },
       {
         "name": "delete_account_link",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["network_egress", "plugin_data_mutation"]
       },
       {
         "name": "upsert_profile_link",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["network_egress", "plugin_data_mutation"]
       },
       {
         "name": "delete_profile_link",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["network_egress", "plugin_data_mutation"]
       },
       {
         "name": "upsert_auth_method",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["network_egress", "plugin_data_mutation"]
       },
       {
         "name": "delete_auth_method",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["network_egress", "plugin_data_mutation"]
       },
       {
         "name": "upsert_account_auth_link",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["network_egress", "plugin_data_mutation"]
       },
       {
         "name": "delete_account_auth_link",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["network_egress", "plugin_data_mutation"]
       },
       {
         "name": "start_oauth",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["secret_access", "network_egress"]
       },
       {
         "name": "exchange_oauth_code",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["secret_access", "network_egress"]
       }
     ],
     "i18n": {
