@@ -13,7 +13,7 @@
   "entry": {
     "module": "stitch_sheets"
   },
-  "capabilities": [],
+  "capabilities": ["network.outbound"],
   "outputs": [],
   "signature": "",
   "contributions": {
